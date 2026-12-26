@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🖕SADXX🖕</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      background: #050505;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .emoji {
+      font-size: 20px;
+      transform: scale(0.1);
+      animation: grow 4s ease-in-out infinite alternate;
+      filter: drop-shadow(0 0 15px #7b7979);
+    }
+
+    .name {
+      margin-top: 25px;
+      color: #ff0033;
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: 10px;
+      opacity: 0;
+      animation: showName 1.5s ease forwards;
+      animation-delay: 2s;
+      text-shadow: 0 0 10px #f4f4f4,
+                   0 0 25px #ffffff;
+    }
+
+    .subtitle {
+      margin-top: 12px;
+      color: #777;
+      font-size: 11px;
+      letter-spacing: 5px;
+      opacity: 0;
+      animation: showName 1.5s ease forwards;
+      animation-delay: 3s;
+    }
+
+    @keyframes grow {
+      0% {
+        font-size: 20px;
+        transform: scale(0.1) rotate(-15deg);
+      }
+      30% {
+        transform: scale(0.5) rotate(5deg);
+      }
+      60% {
+        transform: scale(1.2) rotate(-5deg);
+      }
+      100% {
+        font-size: 150px;
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes showName {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .glow {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      background: #e7e7e7;
+      filter: blur(120px);
+      opacity: 0.15;
+      z-index: -1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="glow"></div>
+
+  <div class="container">
+    <div class="emoji">🖕🏼</div>
+    <div class="name">FVCK LOVE</div>
+    <div class="subtitle">I waited for a love that never came.</div>
+  </div>
+</body>
+</html>
